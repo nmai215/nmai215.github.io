@@ -23,4 +23,8 @@ permalink: /education/
 - Computer Systems Forensics - In progress - Methodologies used for analysis of computer security breaches; Gather and evaluate evidence to perform postmortem analysis of a security breach
 
 ### How My Coursework Prepares Me
-A majority of my coursework taken during my time as a student provides hands-on experience through labs and projects that provides me with the training that prepares me to enter the workforce. I've had in-depth experience with Microsoft Active Directory, performing tasks such as deploying virtual machines, adding and removing users, resetting passwords, and configure peripherals to name a few. I've also had experience using Wireshark to capture and analyze network traffic packets, using Splunk as a SIEM with Sysmon for real-time security monitoring, creating and managing virtual machines, using Powershell to strengthen the network such as changing networking protocols, and using Nessus to detect system vulnerabilities. 
+Most of my coursework has been hands-on, built around labs and projects that mirror the tasks I'll perform in the workforce. I've gained in-depth experience with Microsoft Active Directory, including deploying virtual machines, adding and removing users, resetting passwords, and configuring peripherals, which are core responsibilities in help desk and system administration roles.
+
+On the security side, I've used Wireshark to capture and analyze network traffic and Splunk as a SIEM alongside Sysmon for real-time security monitoring, the same tools SOC analysts rely on to detect and investigate threats. I've also used PowerShell to harden network configurations by disabling insecure protocols, and Nessus to scan systems for vulnerabilities, giving me experience with both monitoring for attacks and reducing the opportunities for them.
+
+Together, these experiences have prepared me to step into an entry-level role and contribute from day one.
