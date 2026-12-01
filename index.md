@@ -18,10 +18,16 @@ Hello! I'm Mai Nguyen, a sophomore at Houston City College, studying Computer Sy
 - **XP Cyber Range Challenges** 
 
 ## Work Experience
-- **[Job Title]**, [Company] – [Dates]: [what you did]
+- **Host/Server/Runner/Busser/Bartender, Soju101** Jun 2025 - May 2026
+- - Helped restore network connectivity during outages, keeping service and payments running
+- - Managed multiple tasks at once in a fast-paced environment
+- **Assistant Manager, Gong Cha** May 2021 - Oct 2024
+- - Configured and maintained label printers
+- - Handled shipment intake and stock recording, flagging shortages to keep high-volume shifts running smoothly
+
 
 ## Career Goal
-[1–2 sentences]
+My short-term goal is to begin my career in IT or, ideally, as a Tier 1 SOC analyst, where I can apply my skills, gain real-world experience, and continue learning on the job. Over time, I plan to grow into leadership roles, with my long-term goal being to become a Chief Information Security Officer (CISO), leading an organization's security strategy and protecting the people who depend on it.
 
 ## My Role Model
 **[Name]** – [who they are]
