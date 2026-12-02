@@ -30,8 +30,8 @@ Hello! I'm Mai Nguyen, a sophomore at Houston City College, studying Computer Sy
 My short-term goal is to begin my career in IT or, ideally, as a Tier 1 SOC analyst, where I can apply my skills, gain real-world experience, and continue learning on the job. Over time, I plan to grow into leadership roles, with my long-term goal being to become a Chief Information Security Officer (CISO), leading an organization's security strategy and protecting the people who depend on it.
 
 ## My Role Model
-"You only have one life to live. Don't waste it on doing something you're not happy with"
-— My Grandmother
+> "You only have one life to live. Don't waste it on doing something you're not happy with"
+> — My Grandmother
 
 My grandmother has always been my role model. When she became a victim of hacking, I saw firsthand how much harm a cyberattack can cause to real people. When I was deciding whether to leave my plan of becoming a surgeon, her words reminded me that following my passion wasn't giving up: it was choosing a life I'd be happy with. She's the reason I had the courage to pursue cybersecurity, and her experience with being hacked reminds me every day why this work matters.
 
