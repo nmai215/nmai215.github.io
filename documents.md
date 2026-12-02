@@ -6,4 +6,4 @@ permalink: /documents/
 
 ## Supporting Documents
 - [Résumé](assets/docs/resume.pdf)
-- [Certificate](assets/docs/certificate1.pdf)
+- [Certificate](assets/images/cisa%20ics%201.pdf)
