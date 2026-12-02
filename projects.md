@@ -12,7 +12,7 @@ permalink: /projects/
 - **Tools / Platforms:**
 - **What I Learned:**
 
-![Screenshot](assets/images/project1.png)
+
 
 ### NDG Guided Labs
 #### [Lab Name]
@@ -27,7 +27,15 @@ permalink: /projects/
 - **What I Learned:**
 
 ### NCL Cyberskyline
-#### NCL [Season Year]
+#### NCL Fall 2026
 - **Description:**
 - **Tools / Platforms:**
+- **What I Learned:**
+
+### Cybersecurity Workforce Simulations
+#### GRC Risk Decision
+#### Vulnerability Prioritization
+#### Cybersecurity Crisis Decision Room
+- **Description: Simulations using AI that require group participation to solve cybersecurity issues**
+- **Tools / Platforms: Claude**
 - **What I Learned:**
