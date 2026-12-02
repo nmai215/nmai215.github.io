@@ -7,7 +7,12 @@ permalink: /projects/
 ## Projects & Hands-On Experience
 
 ### CyberOps Projects
-#### [Project Name]
+#### Mini SOC
+#### Threat Hunting: Splunk
+#### Wireshark Essentials
+#### Wireshark Attack: PCAP Analysis
+#### Vulnerability Scanning: Nessus
+#### Windows System Hardening
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
@@ -21,7 +26,10 @@ permalink: /projects/
 - **What I Learned:**
 
 ### XP Cyber Challenges
-#### [Challenge Name]
+#### Interns & HR on the Domain Controller
+#### Helpdesk Fun: User Workstation Nightmares
+#### Dangerous Drives
+#### Preventative Protection: Thwarting the Imminent Threat
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
@@ -36,6 +44,5 @@ permalink: /projects/
 #### GRC Risk Decision
 #### Vulnerability Prioritization
 #### Cybersecurity Crisis Decision Room
-- **Description: Simulations using AI that require group participation to solve cybersecurity issues**
-- **Tools / Platforms: Claude**
-- **What I Learned:**
+#### Help Desk Role Simulation
+#### SOC Tier 1 Role Simulation
