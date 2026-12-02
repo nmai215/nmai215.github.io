@@ -13,7 +13,7 @@ Hello! I'm Mai Nguyen, a sophomore at Houston City College, studying Computer Sy
 ## Organizations
 - HCC Computer Science Association 
 
-## Competitions, Challenges, Conferences & Workshops
+## Competitions and Challenges
 - **NCL (National Cyber League)** – 2026
 - **XP Cyber Range Challenges** 
 
