@@ -18,10 +18,10 @@ Hello! I'm Mai Nguyen, a sophomore at Houston City College, studying Computer Sy
 - **XP Cyber Range Challenges** 
 
 ## Work Experience
-- **Host/Server/Runner/Busser/Bartender, Soju101** Jun 2025 - May 2026
+- **Host/Server/Runner/Busser/Bartender, Soju101** Jun 2025 - May 2026\
 Helped restore network connectivity during outages, keeping service and payments running\
 Managed multiple tasks at once in a fast-paced environment
-- **Assistant Manager, Gong Cha** May 2021 - Oct 2024
+- **Assistant Manager, Gong Cha** May 2021 - Oct 2024\
 Configured and maintained label printers\
 Handled shipment intake and stock recording, flagging shortages to keep high-volume shifts running smoothly
 
