@@ -1,0 +1,710 @@
+<!DOCTYPE html><html><head><meta charset="UTF-8"><title>ITSY2472_CRN14123_TEAM 3_Submission</title>
+            <style>
+              body{font-family:system-ui,sans-serif;max-width:900px;margin:24px auto;padding:0 16px;color:#111}
+              h1{font-size:1.4rem;margin-bottom:4px}
+              .meta{color:#555;font-size:0.9rem;margin-bottom:24px}
+              .ticket{border:1px solid #ddd;border-radius:8px;padding:16px;margin-bottom:20px;page-break-inside:avoid}
+              .ticket h2{font-size:1.05rem;margin:0 0 12px;border-bottom:1px solid #eee;padding-bottom:8px}
+              table{width:100%;border-collapse:collapse;font-size:0.85rem;margin-bottom:12px}
+              th{text-align:left;color:#666;width:18%;padding:4px 6px;vertical-align:top}
+              td{padding:4px 6px;vertical-align:top}
+              h3{font-size:0.8rem;text-transform:uppercase;color:#444;margin:12px 0 4px}
+              pre{white-space:pre-wrap;background:#f8f8f8;border:1px solid #eee;padding:10px;border-radius:6px;font-size:0.85rem}
+              @media print{.ticket{break-inside:avoid}}
+            </style></head><body>
+            <h1>ServiceNow Simulator — Team Submission</h1>
+            <div class="meta">
+              <div><strong>Student:</strong> Star Nguyen</div>
+              <div><strong>Class Code:</strong> ITSY2472_CRN14123</div>
+              <div><strong>Team ID:</strong> TEAM 3</div>
+              <div><strong>Role (current session):</strong> SOC Tier 1</div>
+              <div><strong>Exported:</strong> 9/22/2026, 7:29:21 PM</div>
+              <div><strong>Tickets included:</strong> 40</div>
+            </div>
+            <p style="font-size:0.85rem;color:#666">Upload this file to Canvas, or open it and use Print → Save as PDF.</p>
+            
+              <div class="ticket">
+                <h2>HD-001 — Computer wont turn on and computer tower makes a long beep noise</h2>
+                <table>
+                  <tr><th>Caller</th><td>Karen (Accounting)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Karen from the accountant team has issues booting in her computer. Nothing is displayed on the monitors, and her computer is making a continuous long beep noise.</pre>
+                <h3>Work Notes</h3>
+                <pre>- Confirmed with caller : Continue to have a beep noise, no display on either monitor, occurred on the first day.
+- Ruled out simple causes: monitor cable and power confirmed connected, monitor tested to be receiving power
+- Diagnosed as likely hardware POST failure (RAM/motherboard) based on beep pattern
+- Unable to resolve remotely due to no OS/display access
+- Escalated to Desktop Support for physical inspection and RAM reseat/replacement</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Unplugged the computer and monitor. Removed the RAM sticks and performed a thorough cleaning, particularly the gold pins. Once cleaning was complete, the CPU was reassembled and connected with the monitor. Power was restored and the issue was resolved.
+</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-002 — Unable to access shared folder from outside company building</h2>
+                <table>
+                  <tr><th>Caller</th><td>Bob (Sales)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Erick Fuentes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Bob from the sales team is unable to access a shared drive while away from his office. He was able to access it the day prior while he was in his office.</pre>
+                <h3>Work Notes</h3>
+                <pre>Confirmed Bob has an internet connection. Verified that the Z: drive worked while he was in the office. Since Bob is currently outside the company network, checked whether he is connected to the company VPN. Advised Bob to connect to the VPN and then retry the Z: drive.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>User connected to the company VPN and access to the Z: shared drive was restored. Confirmed that Bob can access the required files. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-003 — Email received requesting for gift cards</h2>
+                <table>
+                  <tr><th>Caller</th><td>Susan (HR)</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Susan (HR) has received an email from John.Smith@CEO-updates-urgent.com requesting  Karen to buy $500 in Apple gift cards for a team reward.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the reported email and identified multiple phishing indicators, including an unusual external sender domain, urgent language, CEO impersonation, and a request to purchase gift cards. Advised Susan not to reply, click any links, purchase gift cards, or provide information. Escalated the suspected phishing email to the SOC/Security Team for investigation</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Suspected phishing/CEO impersonation attempt identified. User was instructed not to interact with the message or purchase gift cards. Incident escalated to the SOC/Security Team for further investigation and appropriate email-security action.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-004 — Admin password needed to install Adobe Creative Cloud</h2>
+                <table>
+                  <tr><th>Caller</th><td>Mike (Marketing)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>4 - Low</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>2 - Medium</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Mike from Marketing is attempting to install Adobe Creative Cloud, but the installation requires administrator credentials. Mike needs the software installed before his 2 PM presentation and is requesting assistance.</pre>
+                <h3>Work Notes</h3>
+                <pre>Confirmed that Adobe Creative Cloud installation is requesting administrator credentials. Advised Mike that administrator passwords cannot be provided to users. Verified the software request and followed the approved software installation/elevation process. Escalated to the appropriate support team if administrator approval is required.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Adobe Creative Cloud was installed using the approved administrative process. Confirmed with Mike that the application launches successfully. No administrator credentials were provided to the user. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-005 — Laptop sounds really loud and gets hot, slow performance</h2>
+                <table>
+                  <tr><th>Caller</th><td>Sarah (Engineering)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Erick Fuentes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Sarah from Engineering reports that her laptop fan is extremely loud, the bottom of the laptop is too hot to touch, and system performance has become very slow. The issue may indicate overheating or a cooling hardware problem.</pre>
+                <h3>Work Notes</h3>
+                <pre>Confirmed the laptop is running unusually hot with a very loud fan and degraded performance. Advised Sarah to save her work, shut down the laptop, disconnect the charger, and stop using the device until it cools. Checked for blocked ventilation and obvious external airflow issues. Escalated for hardware diagnostics because continued overheating may damage the device.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Laptop was shut down due to excessive heat and possible cooling-system failure. Unable to safely resolve through Service Desk troubleshooting. Escalated to hardware support for inspection of the fan, vents, cooling system, and internal components.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-006 — Payroll account locked after multiple failed login attempts</h2>
+                <table>
+                  <tr><th>Caller</th><td>David (Finance)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>4 - Low</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>2 - Medium</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>David from Finance reports that he forgot his payroll system password and attempted to log in multiple times. His account is now locked. David needs access because payroll is due in approximately three hours.</pre>
+                <h3>Work Notes</h3>
+                <pre>Verified David's identity according to the approved account recovery procedure. Confirmed that the payroll account was locked after multiple unsuccessful login attempts. Assisted with the approved password reset/account unlock process. Advised the user to create a new secure password and not share it with anyone.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>David's identity was verified and the payroll account was unlocked using the approved procedure. Password was reset successfully. Confirmed that David can log in to the payroll system. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-007 — Plugged in USB received in mail, black window flashed on screen</h2>
+                <table>
+                  <tr><th>Caller</th><td>Jessica (Legal)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Jessica from Legal received a USB flash drive from a vendor containing contract documents. After connecting the USB drive to her computer, the expected files did not open and a suspicious black command window briefly appeared on the screen. Possible malware execution is suspected.</pre>
+                <h3>Work Notes</h3>
+                <pre>Advised Jessica to stop using the USB drive and not open or execute any files from it. Instructed her to disconnect the affected computer from the network and leave the system powered on for investigation. Documented the suspicious command window observed after the USB was connected. Escalated the incident to the SOC/Security Team for malware analysis and endpoint investigation.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Potential malware incident involving an untrusted vendor USB device identified. User was instructed to stop interacting with the USB and isolate the affected computer from the network. Incident escalated to the SOC/Security Team for investigation, malware scanning, and containment.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-008 — Zone C printer prints random characters instead of packing slips</h2>
+                <table>
+                  <tr><th>Caller</th><td>Tom (Warehouse)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Joshua Linares</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Tom from the Warehouse reports that the printer in Zone C is not printing packing slips correctly. Each print attempt produces multiple pages containing random letters and smiley-face characters instead of the requested document.</pre>
+                <h3>Work Notes</h3>
+                <pre>Confirmed the issue affects the Zone C printer when printing packing slips. Cleared pending print jobs and restarted the printer. Checked the printer connection and print settings. The symptoms may indicate an incorrect or corrupted printer driver. Reinstalled or updated the appropriate printer driver and sent a test page.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Cleared the print queue and corrected the printer driver/configuration. Printed a test page and packing slip successfully. Confirmed with Tom that the Zone C printer is operating normally. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-009 — left work phone in a Rideshare</h2>
+                <table>
+                  <tr><th>Caller</th><td>Amanda (Exec Assistant)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Amanda (Exec assistant) left her work phone in a rideshare last night. phone doesn't not have a passcode on it </pre>
+                <h3>Work Notes</h3>
+                <pre>-Contacting the drive from last in Rideshare if the phone still there in the car.
+-Using the find the phone option on the phone to see if it can be located.
+- putting the in find mode making it locked until found.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Locked the phone until its found.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-010 — MFA push notifications not received after replacing phone</h2>
+                <table>
+                  <tr><th>Caller</th><td>Marcus (DevOps)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Joshua Linares</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Marcus from DevOps reports that he replaced his phone over the weekend and wiped his old device. His Authenticator app on the new phone is not receiving MFA push notifications, preventing him from logging in to the company VPN.</pre>
+                <h3>Work Notes</h3>
+                <pre>Verified Marcus's identity according to the approved account recovery procedure. Confirmed that the old phone was wiped and is no longer available for MFA authentication. Assisted with the approved MFA re-registration process and enrolled the new phone. Sent a test authentication request to verify push notifications.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>MFA was successfully re-registered on Marcus's new phone. A test push notification was received and approved successfully. Confirmed that Marcus can authenticate and access the VPN. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-011 — Suspected ransomware encrypting files after opening client invoice</h2>
+                <table>
+                  <tr><th>Caller</th><td>Elena (Sales)</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Elena from Sales reports that she opened an invoice received from a client this morning. Shortly afterward, files on her computer began changing, Word documents developed .encrypt extensions, and she can no longer open the affected files. Suspected ransomware infection.</pre>
+                <h3>Work Notes</h3>
+                <pre>Identified indicators consistent with a possible ransomware infection. Instructed Elena to immediately disconnect the computer from wired and wireless networks to help prevent further spread. Advised her not to open additional files, delete evidence, or interact with any ransom message. Documented that the activity began after opening a client invoice and that files are receiving .encrypt extensions. Escalated immediately to the SOC/Security Team for containment and incident response.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Suspected ransomware incident identified and affected endpoint isolated from the network. User instructed to stop using the device. Incident escalated to the SOC/Security Team for containment, malware investigation, recovery, and assessment of possible impact to other systems.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-012 — Former Employee Mailbox Access Request</h2>
+                <table>
+                  <tr><th>Caller</th><td>Chris (Facilities)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>User (Bob, Sales) reports inability to access the Z: shared drive while working from a Starbucks location. Drive mapping worked normally in-office yesterday. Shared drives are hosted on the internal corporate network and are not reachable directly from external/public networks — access requires an active VPN connection. User needs Z: drive access to prep for an upcoming client meeting; time-sensitive.</pre>
+                <h3>Work Notes</h3>
+                <pre>- Received request from Chris (Facilities) regarding access to former employee John’s mailbox.
+- Caller requested John’s password to review pending vendor contracts.
+- Advised that passwords cannot be provided or shared.
+- Request requires verification of authorization and use of the approved mailbox delegation/access procedure.
+- Escalated/referred request to the appropriate IT/Microsoft 365 administrator for authorization and mailbox access.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Request was not fulfilled using the former employee’s password. Password sharing is not permitted. The request was escalated for proper authorization and secure mailbox delegation/access.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-013 — Suspected unauthorized remote access causing mouse movement</h2>
+                <table>
+                  <tr><th>Caller</th><td>Lisa (Customer Support)</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Lisa from Customer Support reports that while typing an email, her mouse began moving across the screen and clicked the Documents folder without her input. Lisa confirmed that nobody was physically using the computer. Possible unauthorized remote access or compromised endpoint is suspected.</pre>
+                <h3>Work Notes</h3>
+                <pre>Documented unexpected mouse movement and clicking without user input. Advised Lisa to disconnect the computer from the network to prevent possible continued unauthorized access. Instructed her to stop using the affected system and not shut it down unless directed by the security team. Escalated immediately to the SOC/Security Team for investigation of possible remote access or endpoint compromise.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Potential unauthorized remote-access incident identified. Affected computer was isolated from the network and the user was instructed to stop using the device. Incident escalated to the SOC/Security Team for investigation, containment, and endpoint analysis.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-014 — spilled coffee on laptop</h2>
+                <table>
+                  <tr><th>Caller</th><td>Kevin (IT Operations)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>4 - Low</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Kenny reyes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Kevin (IT Operations) has spilled a coffee on the company laptop. The screen flickered and went black.
+Kevin from IT Operations reports that he spilled a venti latte on the company laptop keyboard. The screen flickered and then turned off. Kevin also noticed a burnt-plastic smell, indicating possible liquid and electrical damage.</pre>
+                <h3>Work Notes</h3>
+                <pre>-dry the computer to see
+Advised Kevin to stop using the laptop immediately, disconnect the charger and other external devices, and not attempt to power the laptop back on. Due to the liquid spill and burnt-plastic smell, the device may have internal electrical damage. Escalated the laptop to hardware support for inspection and repair or replacement.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Laptop was taken out of service due to liquid damage and possible electrical damage. User was instructed not to power the device back on. Escalated to hardware support for inspection and determination of repair or replacement.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-015 — Marketing unable to access social media sites, receives page "Category: Social Media Blocked"</h2>
+                <table>
+                  <tr><th>Caller</th><td>Nina (Marketing)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Nina from Marketing reports that she cannot access Facebook or Twitter while working on a company social media campaign. When attempting to access Facebook, she receives a company block page stating "Category: Social Media Blocked." Nina requires access to social media for legitimate Marketing business activities.</pre>
+                <h3>Work Notes</h3>
+                <pre>Confirmed that Facebook and Twitter are being blocked by the company's web filtering policy rather than a connectivity issue. Verified that Nina requires social media access for Marketing duties. Advised the user that the Service Desk should not bypass security controls without authorization. Submitted/escalated a request for an approved web-filter exception for Marketing.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Confirmed that access is being restricted by the company's social media filtering policy. User requires access for legitimate Marketing responsibilities. Request escalated to the appropriate network/security administrator for review and approval of a social media access exception.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-016 — Corporate VPN disconnects repeatedly while working remotely</h2>
+                <table>
+                  <tr><th>Caller</th><td>Sam (Remote Worker)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Sam reports that the corporate VPN disconnects approximately every five minutes while working remotely, causing interruptions and loss of work. Sam states that the home internet connection appears stable and other internet services, including streaming, work normally.</pre>
+                <h3>Work Notes</h3>
+                <pre>Confirmed that Sam's general internet connection is working while the corporate VPN continues to disconnect. Had the user reconnect to the VPN and restart the VPN client. Checked the VPN client configuration and connection status. Since the problem appears isolated to the corporate VPN, escalated to the network/VPN support team if the repeated disconnects continue.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>VPN connection was restored and remained stable during testing. Confirmed with Sam that corporate resources are accessible without repeated disconnects. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-017 — Monitor cables too short for standing desk setup</h2>
+                <table>
+                  <tr><th>Caller</th><td>Alex (Design)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Alex from Design reports that the current monitor cables are too short when the standing desk is raised. Alex is requesting longer monitor cables or an appropriate monitor setup that will work safely with the standing desk.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the user's standing desk and monitor connectivity requirements. Confirmed that the existing monitor cables do not provide enough length when the desk is raised. Submitted a request for compatible longer cables or an approved replacement monitor setup. Advised the user not to stretch or place tension on the existing cables.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Compatible longer monitor cables were provided and installed. Tested the monitor with the desk in both sitting and standing positions and confirmed proper operation without cable tension. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-018 — Finance user receives Unauthorized User error on secure printer</h2>
+                <table>
+                  <tr><th>Caller</th><td>Jordan (Finance)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Star Nguyen</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Verified Jordan's identity and confirmed that the badge is being recognized but the secure printer reports "Unauthorized user." Confirmed that Jordan previously had authorized access. Checked the user's printer permissions and secure-print access. Escalated to the appropriate printer/access administration team if permissions cannot be restored by the Service Desk.</pre>
+                <h3>Work Notes</h3>
+                <pre>Verified Jordan's identity and confirmed that the badge is being recognized but the secure printer reports "Unauthorized user." Confirmed that Jordan previously had authorized access. Checked the user's printer permissions and secure-print access. Escalated to the appropriate printer/access administration team if permissions cannot be restored by the Service Desk.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Jordan's secure printer permissions were verified and restored. Tested badge authentication and confirmed successful access to the 3rd-floor secure printer. User can print securely again. Issue resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-019 — Suspicious SMS impersonating IT requests MFA authentication code</h2>
+                <table>
+                  <tr><th>Caller</th><td>Taylor (Sales)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Taylor from Sales reports receiving a text message claiming to be from the IT Department. The message states that Taylor's account is expiring and asks Taylor to reply with the 6-digit code from the authenticator app. This is suspected to be an MFA phishing/smishing attempt.</pre>
+                <h3>Work Notes</h3>
+                <pre>Advised Taylor not to reply to the text message or provide any MFA/authenticator codes. Confirmed that MFA codes should not be shared through unsolicited messages. Asked Taylor not to click any links in the message and to preserve the message for investigation. Escalated the suspected smishing/MFA phishing attempt to the SOC/Security Team.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Suspected smishing attempt impersonating the IT Department identified. User did not provide the MFA code and was instructed not to interact with the message. Incident escalated to the SOC/Security Team for investigation and appropriate security action.</pre>
+              </div>
+              <div class="ticket">
+                <h2>HD-020 — Vendor macro-enabled Excel file crashes when Enable Content is selected</h2>
+                <table>
+                  <tr><th>Caller</th><td>Morgan (Data Science)</td><th>Category</th><td>Inquiry / Help</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">Service Desk</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">HELPDESK / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Morgan from Data Science reports receiving a macro-enabled Excel spreadsheet from a vendor for forecasting. Each time Morgan selects "Enable Content," Microsoft Excel crashes completely. The unexpected behavior occurs specifically when macros are enabled, creating a potential security concern.</pre>
+                <h3>Work Notes</h3>
+                <pre>Advised Morgan to stop opening the spreadsheet and not enable macros again. Documented that Excel crashes immediately after "Enable Content" is selected. Because the file came from an external vendor and contains macros that trigger abnormal behavior, treated the file as potentially malicious. Advised the user to preserve the file for analysis and escalated the incident to the SOC/Security Team.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Potentially suspicious macro-enabled Excel file identified. User was instructed not to reopen the file or enable its macros. Incident escalated to the SOC/Security Team for file analysis, malware scanning, and further investigation.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1001 — User J.Smith logged in new york first but later in Russia.</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>3 - Moderate</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>SIem generated an impossible travel alert at 2:11 AM for J. Smith. It was a successful login in New York, followed 15 minutes later by another login from St. Petersburg, Russia. </pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed SIEM impossible travel alert for J.Smith. Successful authentication was observed from New York, USA, followed 15 minutes later by a successful authentication from St. Petersburg, Russia. Investigating source IP addresses, authentication history, MFA activity, device information, and other recent login events. User verification should be performed to determine whether the Russia login was authorized. If unauthorized, revoke active sessions, reset credentials, and escalate for further investigation.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Confirmed the impossible travel alert for J .Smith was investigated. Authentication activity from New York, USA and St. Petersburg, Russia was reviewed. Source IP addresses, login history, MFA activity, and device information were checked. The suspicious session was addressed and the account was secured as needed. Incident closed after completing the investigation and documenting the findings.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1002 — Encoded PowerShell command executed on workstation-42, Suspicious PowerShell execution utilizing the windowstyle hidden and -enc ( encoded command) flag on workstation -42</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Francis Gabba</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>EDR detected powershell.exe executing on workstation-42 at 9:22 AM with hidden window and encoded command parameters. The use of -w hidden and -enc indicates that the PowerShell command was intentionally concealed and obfuscated. This behavior may be associated with malware, unauthorized scripting, or post-exploitation activity and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the EDR alert for encoded PowerShell execution on workstation-42. Investigating the full command line, decoded PowerShell content, parent process, user account, process tree, network connections, and related endpoint events. The workstation should be isolated if malicious activity is confirmed, and any associated files, hashes, or persistence mechanisms should be reviewed.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the encoded PowerShell activity on workstation-42. The PowerShell command, related processes, and endpoint activity were reviewed, and the system was secured as necessary. Suspicious activity was contained and findings were documented. Incident resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1003 — data sent to unknown IP</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Network</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / kenny reyes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>A large Date exfiltration of 8.4 GB was sent to aN unknown external IP from a Finance-server-01 over HTTPS at 03:32am.</pre>
+                <h3>Work Notes</h3>
+                <pre>Look at finance-server-01 to find out what was shared.
+what was shared to calculate priority, urgency and impact.
+use reverse IP lookup find out where the date was sent to.
+lock the finance server locking anybody from sending date to out
+Isolated source host from network via EDR/NDR containment to halt any ongoing transfer. Blocked destination IP/domain at firewall/proxy. Disabled associated user account pending investigation. Preserved NDR packet captures/flow logs for forensic review.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>If confirmed malicious active exfiltration to escalate if its expected outcome given severity). 
+Block any contact to the unknown receiver. 
+Anaylyze who sent the data in order to investigate further. </pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1004 — Received an alert that</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Joshua Linares</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Received an alert that a work station's virus protection was disabled. Contacted the employee immediately but the employee claims to be unaware of the virus protection being disabled.</pre>
+                <h3>Work Notes</h3>
+                <pre>Work station's virus protection was disabled. The work station was disabled immediately and isolated. Employee was instructed to report to H.R. immediately and to not return to the work station until further notification. Complete scan of the network was conducted, investigation into the matter was launched by Forensics team and H.R.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigation is ongoing with a complete forensic scan</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1005 — User entered Active Directory credentials into phishing website</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>A phishing incident was reported at 11:15 AM after the user clicked a payroll link in a spoofed email. The user stated that they entered their Active Directory credentials into the fraudulent website. The incident was escalated from the Help Desk. The exposed credentials may allow unauthorized account access and require immediate investigation and account protection.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the phishing escalation and confirmed the user entered Active Directory credentials into a fraudulent payroll website. Investigating recent authentication activity, source IP addresses, MFA events, mailbox activity, and any suspicious account changes. The user's password should be reset, active sessions revoked, and the phishing URL and sender reviewed and blocked as appropriate.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the phishing incident involving exposed Active Directory credentials. The affected account was secured, credentials were reset as necessary, active sessions were reviewed, and suspicious authentication activity was checked. The phishing indicators were documented and the incident was resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1006 — Unauthorized privilege escalation to Domain Admins detected</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>AD logs detected a privilege escalation event at 1:02 AM. The account svc-backup-admin was unexpectedly added to the Domain Admins group by the compromised account j.doe. This change grants highly privileged domain-level access and may indicate unauthorized administrative activity or account compromise. Immediate investigation is required.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the privilege escalation alert involving svc-backup-admin and j.doe. Investigating the group membership change, affected accounts, authentication history, source host, recent administrative actions, and related Active Directory events. The unauthorized Domain Admins membership should be removed, the compromised j.doe account secured, active sessions reviewed, and additional privilege changes checked for persistence.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the unauthorized privilege escalation involving svc-backup-admin. The improper Domain Admins membership was removed, the compromised account was secured, related authentication and administrative activity were reviewed, and no additional unauthorized privilege changes remained. Findings were documented and the incident was resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1007 — Command and Control beaconing detected to 194.23.1.5</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Network</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>Firewall monitoring detected repeated outbound connections occurring every 60 seconds to flagged Command and Control IP address 194.23.1.5 at 12:44 PM. The regular heartbeat pattern is consistent with possible malware beaconing or an infected host communicating with external command infrastructure. Immediate investigation is required to identify the source system and determine whether compromise has occurred.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the C2 beaconing alert showing repeated connections every 60 seconds to known Command and Control IP 194.23.1.5. Investigating the internal source host, user account, running processes, network connections, DNS activity, and related endpoint alerts. The affected host should be isolated if malicious activity is confirmed, the C2 IP blocked, and associated indicators of compromise reviewed across the environment.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the C2 beaconing activity to 194.23.1.5. The affected host and related network activity were reviewed, malicious communication was contained as necessary, and the C2 destination was blocked. Relevant indicators were documented and the incident was resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1008 — Suspicious scheduled task JavaUpdateCore executing bitsadmin</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>EDR detected a suspicious scheduled task named JavaUpdateCore at 8:10 AM. The task was configured to run cmd.exe and execute bitsadmin transfer activity. This behavior may indicate persistence, unauthorized file transfer, or malware execution and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the EDR alert for the newly created JavaUpdateCore scheduled task. Investigating the task creator, affected host, user account, command line, parent process, downloaded files, network destinations, and related endpoint activity. The scheduled task should be disabled or removed if unauthorized, and any associated files or indicators should be reviewed for malicious activity.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the suspicious JavaUpdateCore scheduled task and related bitsadmin activity. The task and associated processes were reviewed, unauthorized persistence was removed as necessary, and the affected system was secured. Findings were documented and the incident was resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1009 — Emails containing personal information such SSN;s were emailed to a personal email</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Data Loss</td></tr>
+                  <tr><th>State</th><td>Escalated to IR</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Erick Fuentes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>At 4:45 the system alerted that an excel file containing 4,500 SSNs was emailed to a personal email. The destination is a personal, non-corporate email account outside organizational control. The alert indicates potential unauthorized disclosure of sensitive data being </pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed DLP alert generated at 4:45 PM. Alert indicates an Excel file containing approximately 4,500 SSNs was transmitted to an external personal Gmail address. Classified as a high-impact Data Loss incident due to the volume and sensitivity of the PII involved. Initial triage should validate the sender and source endpoint, identify the affected file, review email/DLP logs, determine whether the external transmission was authorized, and check for additional external transfers involving the user or file .Due to the potential exposure of 4,500 SSNs, recommend immediate escalation for further investigation and containment.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Due to the sensitivity and volume of the exposed PII, the incident has been escalated to Incident Response for further investigation and containment. IR should validate the sender's authorization, determine the scope of exposure, review related DLP and email activity, and take appropriate containment actions.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1010 — Brute force SSH attack against jump-server-01 followed by successful login</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>SIEM detected a brute force attack against jump-server-01 at 7:30 AM. A total of 450 failed SSH login attempts originated from IP address 112.54.2.1, followed by one successful login. The successful authentication after numerous failed attempts may indicate compromised credentials and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed SIEM alert showing 450 failed SSH authentication attempts against jump-server-01 from IP address 112.54.2.1, followed by one successful login. Investigating the successful authentication, affected user account, source IP address, login history, and related system activity. The source IP should be blocked if confirmed malicious, active sessions reviewed, and the affected account secured if unauthorized access is confirmed.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the SSH brute force alert against jump-server-01. The suspicious authentication activity and successful login were reviewed, the affected account and active sessions were secured as necessary, and the malicious source was addressed. Incident investigation completed and documented.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1011 — Mimikatz credential dumping detected in LSASS memory on HR-Desktop-09. </h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Erick Fuentes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>EDR generated an alert at 2:15 PM indicating a MimiKatz credential-Dumping signature was detected in the memory of LSASS.exe on endpoint HR-Desktop-09. Because MimiKatz is commonly associated with credential theft, the alert should be treated as a potential credential-compromise incident and investigated immediately. </pre>
+                <h3>Work Notes</h3>
+                <pre>- Reviewed EDR alert and confirmed Mimikatz signature detected in memory.
+ - Affected endpoint: HR-Desktop-09.
+- Affected process: LSASS.exe.
+- Detection indicates potential credential-dumping activity.
+- Reviewed available EDR telemetry for the affected host and process.
+- Host should be isolated from the network to prevent potential credential theft or lateral movement.
+- Preserve relevant EDR/process telemetry for further investigation.
+- Review recent logons, parent/child processes, command-line activity, and other endpoint alerts.
+- Reset credentials for potentially affected accounts according to incident-response procedures.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>The severity of the detection, the endpoint should be contained and the incident escalated to SOC Tier for further investigation. Final resolution is pending confirmation of the source of the Mimikatz activity and assessment of potential credential compromise. </pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1012 — Suspicious inbox forwarding rule detected for J.Doe</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>3 - Moderate</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>2 - Medium</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>O365 logs detected a suspicious inbox rule created by user J.Doe at 11:55 AM. The rule forwards messages containing "invoice" or "wire transfer" to badguy@hacker.com and moves the original messages to Deleted Items. This behavior may indicate mailbox compromise, unauthorized data forwarding, or business email compromise and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the suspicious inbox rule associated with J.Doe. The rule forwards financial-related messages containing "invoice" or "wire transfer" to badguy@hacker.com and moves the original messages to Deleted Items. Investigating account sign-in history, mailbox audit logs, MFA activity, and other inbox rules. The malicious forwarding rule should be removed, active sessions reviewed, and the account credentials reset if unauthorized access is confirmed.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the suspicious inbox rule for J.Doe. The unauthorized forwarding rule was identified and removed, account activity was reviewed, and the mailbox was secured as necessary. The incident was documented and no further suspicious forwarding rules were found.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1013 — SQL injection attempts detected against customer against customer portal with successful HTTP 200 response. </h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>5 - Planning</td></tr>
+                  <tr><th>Impact</th><td>3 - Low</td><th>Urgency</th><td>3 - Low</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Erick Fuentes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>WAF detected multiple blocked SQL injection payloads targeting the customer portal at 6:20 AM. Security alert intake. One subsequent request received an HTTP 200 OK response, requiring investigation to determine whether the request bypassed WAF protections and whether the application processed malicious input successfully.</pre>
+                <h3>Work Notes</h3>
+                <pre>- Reviewed WAF alert and confirmed multiple SQL injection attempts targeting the customer portal.
+- Detected UNION SELECT SQLi payload patterns in the blocked requests.
+- Confirmed WAF blocked multiple malicious requests.
+- Identified one subsequent request that returned HTTP 200 OK.
+- Reviewed available WAF and web application logs to correlate the requests and determine whether the successful response contained evidence of SQLi execution.
+- Check the affected endpoint, source IP, request parameters, response body, and application/database logs for indicators of successful exploitation.
+- Review database activity for unexpected queries, data access, or errors corresponding to the alert timeframe.
+- No confirmed data compromise established from the initial alert information.
+-Escalate to SOC Tier 2/IR if evidence indicates WAF bypass, successful SQL injection, unauthorized database access, or data exposure.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Multiple SQL injections were rejected by the WAF but, one request returned HTTP 200 OK and requires further validation. Incident remains In Progress pending confirmation from application and database logs. Escalate to SOC Tier 2/IR if successful exploitation or unauthorized data access is identified. </pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1014 — Possible ransomware activity detected - VSS shadow copies deleted</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>EDR generated a ransomware precursor alert at 10:30 AM after vssadmin.exe was executed with the command "Delete Shadows /All /Quiet". This command deletes Windows Volume Shadow Copies and may prevent recovery of files from previous versions. This behavior is commonly associated with ransomware activity and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the EDR alert involving vssadmin.exe deleting all Volume Shadow Copies. Investigating the affected host, user account, parent process, command-line activity, recently created or executed files, and other EDR alerts. The system should be isolated if additional malicious activity is confirmed. File hashes, process activity, and network connections should be reviewed for indicators of ransomware.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the ransomware precursor alert involving deletion of Volume Shadow Copies. The affected host and process activity were reviewed, suspicious activity was contained as necessary, and relevant evidence was documented. No additional ransomware activity remained after remediation and the incident was closed.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1015 — Domain admin credentials exposed in cleartext on world-readable network share</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Erick Fuentes</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>SIEM generated an alert at 01:10 PM after a discovery tool identified passwords.txt containing domain administrator credentials on the world-readable network share //FS01/Public. They are exposed and vulnerable.</pre>
+                <h3>Work Notes</h3>
+                <pre>- Reviewed SIEM alert and confirmed discovery of passwords.txt on //FS01/Public.
+- File reportedly contains domain administrator credentials in cleartext.
+- Confirmed the share is configured as world-readable, creating potential unauthorized access to the credentials.
+- Identify the affected domain administrator account(s) and determine whether the credentials are currently valid.
+- Restrict access to //FS01/Public and remove the exposed credential file from the accessible share.
+- Initiate password reset for the affected domain administrator account(s) according to security procedures.
+- Review file access/audit logs to determine which users or systems accessed passwords.txt.
+- Review authentication logs for suspicious activity involving the affected privileged accounts.
+- Preserve relevant SIEM, file-access, and authentication logs for investigation.
+- Escalate to SOC Tier 2/IR due to potential privileged credential exposure and possible unauthorized access.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Domain administrator credentials were identified in cleartext on a world-readable network share. The alert requires containment through removal/restriction of the exposed file, credential reset, and review of access and authentication logs. Escalate to SOC tier 2 to determine whether the credentials were accessed or misused.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1016 — Mass deletion of 45,000 files from Marketing Share by m.jones</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>File server logs detected an unusually high volume of file deletions at 3:15 AM. User m.jones deleted approximately 45,000 files from the Marketing Share within 10 minutes. This activity may indicate accidental deletion, compromised credentials, malicious insider activity, or ransomware-related behavior and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed file server alert showing user m.jones deleted approximately 45,000 files from the Marketing Share within 10 minutes. Investigating the user account, source device, authentication history, recent file activity, and other security alerts. The account and affected system should be contained if unauthorized activity is confirmed, and available backups or snapshots should be reviewed for file recovery.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the unusual file deletion activity involving m.jones and the Marketing Share. Account activity and file server logs were reviewed, the affected account and system were secured as necessary, and recovery options were evaluated. The incident was documented and remediation was completed.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1017 — Successful VPN Login from Known TOR Exit Node </h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>Escalated to Tier 2</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Joshua Linares</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>VPN logs detected a successful login for user t.wilson at 8:00 AM originating from a known TOR exit node IP address. The use of an anonymous proxy may indicate unauthorized access, credential compromise, or an attempt to conceal the login source. The authentication activity requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the VPN alert showing a successful login for t.wilson from a known TOR exit node. Investigating the source IP, device information, MFA activity, recent authentication history, and other VPN sessions associated with the account. The user should be contacted to verify the login, and active sessions should be revoked and credentials secured if the activity is unauthorized.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>A successful VPN login for user t.wilson originating from a known TOR exit node. The available information is insufficient to determine whether the authentication was legitimate or the result of compromised credentials. Incident escalated to SOC Tier 2 for user validation, authentication log analysis, and additional containment actions if unauthorized access is confirmed.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1018 — 300 failed login attempts against built-in Administrator account</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>3 - Moderate</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>2 - Medium</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>AD logs detected 300 failed login attempts against the built-in Administrator account at 11:45 PM. The attempts originated from internal IP address 10.0.5.22. The high number of failed authentications may indicate a brute force attack, compromised internal host, or unauthorized credential guessing and requires investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the alert showing 300 failed login attempts against the built-in Administrator account from internal IP 10.0.5.22. Investigating the source host, authentication logs, affected account, recent user activity, and related security events. The source system should be identified and isolated if malicious activity is confirmed. Account lockout status and additional login attempts should also be reviewed.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the repeated failed login attempts against the built-in Administrator account. The source IP and authentication activity were reviewed, the affected systems were secured as necessary, and no successful unauthorized login was identified. Findings were documented and the incident was resolved.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1019 — Suspicious PowerShell Download of Executable Payload from External URL</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Endpoint</td></tr>
+                  <tr><th>State</th><td>Escalated to Tier 2</td><th>Priority</th><td>2 - High</td></tr>
+                  <tr><th>Impact</th><td>2 - Medium</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Joshua Linares</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>EDR generated an alert at 4:20 PM after detecting PowerShell executing Invoke-WebRequest to download an executable file named payload.exe from an external Pastebin URL to C:\Temp\payload.exe.</pre>
+                <h3>Work Notes</h3>
+                <pre>Identified the activity as suspicious because PowerShell was used to download an executable payload from an external file-hosting location. Reviewed available EDR process activity for the affected endpoint and user. The investigation should determine if  the PowerShell parent process, initiating user, payload file hash, whether payload.exe executed, and whether additional suspicious processes or network connections occurred.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Tier 1 triage identified suspicious PowerShell activity involving the download of an executable payload from an external Pastebin URL. Available alert information confirms the file download attempt but does not establish whether the payload executed or whether the endpoint is compromised. Incident escalated to SOC Tier 2 for additional endpoint analysis, payload/hash investigation, and containment as appropriate.</pre>
+              </div>
+              <div class="ticket">
+                <h2>INC1020 — Public access enabled on customer-kyc-data-prod S3 bucket</h2>
+                <table>
+                  <tr><th>Caller</th><td>System Monitor</td><th>Category</th><td>Security</td></tr>
+                  <tr><th>State</th><td>In Progress</td><th>Priority</th><td>1 - Critical</td></tr>
+                  <tr><th>Impact</th><td>1 - High</td><th>Urgency</th><td>1 - High</td></tr>
+                  <tr><th>Assignment Group</th><td colspan="3">SOC Tier 1</td></tr>
+                  <tr><th>Role / Last editor</th><td colspan="3">SOC / Franklin Martinez</td></tr>
+                </table>
+                <h3>Description</h3>
+                <pre>AWS CloudTrail detected a bucket policy change at 9:00 AM on the S3 bucket customer-kyc-data-prod. The policy was modified to allow Principal: *, which may permit public access to the bucket. Because this bucket may contain sensitive customer KYC data, the change could expose confidential information and requires immediate investigation.</pre>
+                <h3>Work Notes</h3>
+                <pre>Reviewed the CloudTrail alert showing that the customer-kyc-data-prod S3 bucket policy was modified to allow Principal: *. Investigating the IAM user or role that made the change, source IP address, CloudTrail activity, bucket access logs, and whether any objects were accessed publicly. Public access should be removed if the change was unauthorized, and the responsible credentials should be reviewed and secured.</pre>
+                <h3>Resolution Notes</h3>
+                <pre>Investigated the unauthorized S3 bucket policy change affecting customer-kyc-data-prod. Public access was removed as necessary, related CloudTrail activity and account permissions were reviewed, and the bucket was secured. Findings were documented and the incident was resolved.</pre>
+              </div>
+            </body></html>
