@@ -95,3 +95,8 @@ permalink: /projects/
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
+#### Building This Portfolio
+- **Description:** Designed and built this portfolio website from scratch using GitHub Pages, organizing my work into separate pages with a shared navigation bar.
+- **Tools / Platforms:** GitHub, GitHub Pages, Jekyll, Markdown, HTML
+- **What I Learned:** I learned the basics of HTML and Markdown, including how to structure pages, add images, and create links. I also learned how websites locate files, which helped me troubleshoot broken links caused by relative file paths, spaces in file names, and case-sensitive names. Along the way, I applied security thinking to web development: adding `rel="noopener noreferrer"` to links that open in new tabs to prevent tabnabbing. Understanding HTML also helps me in cybersecurity, since reading a page's code is key to analyzing phishing sites and understanding web attacks like cross-site scripting (XSS).
