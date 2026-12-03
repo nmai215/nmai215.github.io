@@ -40,6 +40,6 @@ My grandmother has always been my role model. When she became a victim of hackin
 
 ## My contact
 Email: starnguyen0215@gmail.com\
-[LinkedIn: https://www.linkedin.com/in/mai-nguyen-479b6137b](https://www.linkedin.com/in/mai-nguyen-479b6137b)
+LinkedIn: [https://www.linkedin.com/in/mai-nguyen-479b6137b](https://www.linkedin.com/in/mai-nguyen-479b6137b)
 
 
