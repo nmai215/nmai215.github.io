@@ -48,14 +48,17 @@ permalink: /projects/
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [Helpdesk Fun: User Workstation Nightmares](/assets/docs/XP%202.pdf)
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [Dangerous Drives](/assets/docs/XP%203.pdf)
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [Preventative Protection: Thwarting the Imminent Threat](/assets/docs/XP%204.pdf)
 - **Description:**
 - **Tools / Platforms:**
@@ -72,18 +75,22 @@ permalink: /projects/
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [Vulnerability Prioritization](/assets/docs/Vulnerability%20Prioritization.pdf)
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [Cybersecurity Crisis Decision Room](/assets/docs/Cybersecurity%20Crisis%20Decision%20Room.pdf)
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [Help Desk Role Simulation](/assets/docs/Help%20Desk%20Role%20Simulation.html)
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
+  
 #### [SOC Tier 1 Role Simulation](/assets/docs/SOC%20Tier%201.html)
 - **Description:**
 - **Tools / Platforms:**
