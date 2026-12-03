@@ -1,2 +1,0 @@
-profilepic
-wordcloud
