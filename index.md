@@ -39,6 +39,7 @@ My grandmother has always been my role model. When she became a victim of hackin
 ![Word cloud](assets/images/wordcloud.jpg)
 
 ## My contact
-<p>Email: starnguyen0215@gmail.com<br>LinkedIn: www.linkedin.com/in/mai-nguyen-479b6137b</p>
+Email: starnguyen0215@gmail.com\
+[LinkedIn](www.linkedin.com/in/mai-nguyen-479b6137b)
 
 
