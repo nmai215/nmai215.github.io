@@ -5,5 +5,5 @@ permalink: /documents/
 {% include nav.html %}
 
 ## Supporting Documents
-- [Résumé](assets/docs/RESUME%202026.pdf){:target="_blank"}
+- [Résumé](/assets/docs/RESUME%202026.pdf){:target="_blank"}
 - [CISA ICS Training](assets/docs/cisa-ics-certificates.pdf){:target="_blank"}
