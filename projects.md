@@ -91,7 +91,7 @@ permalink: /projects/
 - **Tools / Platforms:**
 - **What I Learned:**
   
-#### [SOC Tier 1 Role Simulation](/assets/docs/SOC%20Tier%201.html){:target="_blank"}
+#### [SOC Tier 1 Role Simulation](/assets/docs/SOC%20Tier%201%20Simulation.html){:target="_blank"}
 - **Description:**
 - **Tools / Platforms:**
 - **What I Learned:**
