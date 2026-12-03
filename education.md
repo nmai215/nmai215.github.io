@@ -5,8 +5,8 @@ permalink: /education/
 {% include nav.html %}
 
 ## Education & Coursework
-**Degree Program:** AAS Computer Systems Networking - Cybersecurity Specialization
-**Expected Graduation:** Dec 2026
+<p>**Degree Program:** AAS Computer Systems Networking - Cybersecurity Specialization<br>
+**Expected Graduation:** Dec 2026</p>
 
 ### Relevant Courses
 - Unix Operating Systems I – Completed – Unix essentials
