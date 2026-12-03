@@ -11,22 +11,27 @@ permalink: /projects/
 - **Description:** Built a small-scale Security Operations Center (SOC) lab by installing Sysmon on a Windows virtual machine and forwarding its logs to Splunk for centralized monitoring and analysis.
 - **Tools / Platforms:** Sysmon, Splunk, Windows 11
 - **What I Learned:** I learned how Sysmon records detailed security events such as process creation, network connections, and file changes, and how to use Splunk as a SIEM to search those logs and spot suspicious activity. This project gave me hands-on experience with the same monitoring and investigation workflow used by SOC analysts.
+  
 #### [Threat Hunting: Splunk](/assets/docs/Threat%20Hunting.pdf)
 - **Description:** Practiced threat hunting by generating system activity on a Windows 11 machine, such as making failed login attempts and running PowerShell activity, and then using Splunk to search and analyze the resulting Sysmon logs.
 - **Tools / Platforms:** Sysmon, Splunk, Windows 11
-- **What I Learned:** I learned how to proactively hunt for threats instead of waiting for alerts, and what types of activity can indicate an attack, such as suspicious process creation and password spraying. I also learned how to write Splunk searches to find these patterns in large volumes of log data. 
+- **What I Learned:** I learned how to proactively hunt for threats instead of waiting for alerts, and what types of activity can indicate an attack, such as suspicious process creation and password spraying. I also learned how to write Splunk searches to find these patterns in large volumes of log data.
+  
 #### [Wireshark Essentials](/assets/docs/Wireshark%20essentials.pdf)
 - **Description:** Captured and analyzed live network traffic in Wireshark, applying display filters and inspecting individual packets to understand how data moves across a network.
 - **Tools / Platforms:** Wireshark, Windows 11
-- **What I Learned:** I learned how to filter traffic by protocol, IP address, and port, how to follow TCP streams to reconstruct conversations, and how protocols like TCP and HTTP appear at the packet level. I also learned how analysts use packet captures to investigate suspicious activity and confirm whether an attack occurred. 
+- **What I Learned:** I learned how to filter traffic by protocol, IP address, and port, how to follow TCP streams to reconstruct conversations, and how protocols like TCP and HTTP appear at the packet level. I also learned how analysts use packet captures to investigate suspicious activity and confirm whether an attack occurred.
+  
 #### [Wireshark Attack: PCAP Analysis](/assets/docs/Wireshark%20attack.pdf)
 - **Description:** Analyzed network traffic captures from simulated attacks to identify suspicious behavior and determine what type of attack occurred.
 - **Tools / Platforms:** Wireshark, Windows 11
 - **What I Learned:** I learned how to recognize attack patterns in network traffic and identify two types of attacks: a port scan, revealed by a single host sending connection requests to many ports in a short time, and a brute-force attack, revealed by repeated login attempts against HTTP from the same source. This showed me how analysts use packet captures to confirm and classify attacks during an investigation.
+  
 #### [Vulnerability Scanning: Nessus](/assets/docs/Vulnerability%20scanning.pdf)
 - **Description:** Ran a vulnerability scan on my own Windows 11 system using Nessus, then reviewed and prioritized the findings by severity.
 - **Tools / Platforms:** Nessus, Windows 11
 - **What I Learned:** I learned how to read a Nessus report, where findings are ranked by severity (Critical, High, Medium, Low, and Info), and how to interpret issues, such as an untrusted SSL certificate. I also learned why vulnerability scanning is a proactive security control: even when few vulnerabilities are found, it identifies weaknesses before an attacker can exploit them. Scan results also help security teams make risk-based decisions by separating real risks from background noise.
+  
 #### [Windows System Hardening](/assets/docs/System%20hardening.pdf)
 - **Description:** Hardened a Windows 11 system by enabling security controls that reduce risk, including potentially unwanted app (PUA) protection, tamper protection, automatic screen lock, and Windows Defender Firewall.
 - **Tools / Platforms:** Windows 11, Windows Security, Windows Defender Firewall
