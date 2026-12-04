@@ -37,32 +37,26 @@ permalink: /projects/
 - **Tools / Platforms:** Windows 11, Windows Security, Windows Defender Firewall
 - **What I Learned:** I learned how each control reduces the system's attack surface: PUA protection blocks unwanted software, tamper protection stops malware from disabling security settings, automatic screen lock prevents unauthorized physical access, and the firewall filters unwanted network traffic. I also learned that threats are always present even when no attack is visible, so layering multiple protections (defense in depth) is essential to keeping a system secure.
 
-### NDG Guided Labs
-#### [Lab Name]
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
-
 ### XP Cyber Challenges
 #### [Interns & HR on the Domain Controller](/assets/docs/XP%201.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Secured a company's file shares so that only authorized employees could access sensitive HR and Accounting data. In Active Directory, I disabled a user account, created security groups (HRSec, AccountingSec, and Miscellaneous), assigned users to them, and restricted two users so they could only log on to a specific workstation. On a Linux file server, I configured Samba shares and file system permissions so that each share was limited to its department's security group and Domain Admins, with access explicitly denied to everyone else.
+- **Tools / Platforms:** Active Directory Users and Computers, Windows Server (Domain Controller), Linux
+- **What I Learned:** I learned how to apply the principle of least privilege by giving users only the access their roles require, and why managing permissions through security groups is more scalable and less error-prone than assigning them to individual users. I also learned how Windows and Linux systems work together in a domain environment, and how to layer security by restricting access at both the Samba share level and the Linux file system level. This lab also reinforced good habits like backing up configuration files before making changes and disabling accounts that should no longer have access, such as a former employee's account.
   
 #### [Helpdesk Fun: User Workstation Nightmares](/assets/docs/XP%202.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Resolved several issues on a user's Windows workstation while logged in as that user, Sergio Chanel. I restored swapped mouse buttons and hidden desktop icons, fixed a lost internet connection by disabling an incorrect proxy server setting, and mapped the HR network share to drive H. Before mapping the drive, I used the `net use` command to check for and remove existing connections that could conflict with the new mapping.
+- **Tools / Platforms:** Windows 10 Settings, File Explorer, Command Prompt
+- **What I Learned:** I learned how to diagnose and fix common end-user issues methodically, the kind of tickets help desk and IT support staff handle every day. I also learned how to manage network drive connections from both the command line and the graphical interface. The proxy issue showed me a security connection as well: unexpected proxy settings can be a sign of malware or an attacker trying to intercept web traffic, so knowing where to check them is useful beyond basic troubleshooting.
   
 #### [Dangerous Drives](/assets/docs/XP%203.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Cleaned an infected USB drive on a sheep-dip workstation, an isolated computer used to safely scan removable media. After enabling hidden items in File Explorer, I found that the antivirus had been set up with scan exclusions, removed them, and scanned the drive with ClamWin. I deleted each infected file individually so the legitimate HR files stored alongside them stayed intact, then re-scanned to confirm the drive was clean. I also found a hidden virus disguised as a fake "Microsoft Security Essence" shortcut, traced its target to a malicious batch file hidden in `C:\Windows\System32`, and removed both the malware's folder and the shortcut.
+- **Tools / Platforms:** ClamWin Antivirus, Windows File Explorer, Windows (sheep-dip workstation)
+- **What I Learned:** I learned how to remove malware while preserving data integrity, since deleting an entire infected folder would have destroyed legitimate business files. I also learned common tricks attackers use to avoid detection: hiding files, adding antivirus exclusions so their files aren't scanned, and disguising malware with names that look like real security software. This lab showed me why it's important to verify the results with a second scan, and why organizations use isolated sheep-dip machines to inspect USB drives before they reach the main network.
   
 #### [Preventative Protection: Thwarting the Imminent Threat](/assets/docs/XP%204.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Protected a Windows domain controller from an active EternalBlue attack. Using PowerShell as an administrator, I checked whether the vulnerable SMBv1 protocol was enabled with `Get-SmbServerConfiguration`, disabled it with `Set-SmbServerConfiguration`, and ran the check again to confirm the change. This stopped the attack without blocking port 445, which the network still needed for normal file sharing over newer SMB versions.
+- **Tools / Platforms:** PowerShell, Windows Server (Domain Controller)
+- **What I Learned:** I learned how EternalBlue exploits a flaw in the outdated SMBv1 protocol, and why disabling vulnerable legacy protocols is an effective way to reduce a system's attack surface. I also learned to weigh security against availability: blocking port 445 entirely would have stopped the attack but also broken file sharing, while disabling only SMBv1 removed the risk and kept the network working. Finally, the lab reinforced the habit of verifying every change instead of assuming it worked.
 
 ### NCL Cyberskyline
 #### NCL Fall 2026
