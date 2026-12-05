@@ -76,28 +76,29 @@ permalink: /projects/
 
 ### Cybersecurity Workforce Simulations
 #### [GRC Risk Decision](/assets/docs/GRC%20Risk%20Decision.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Led a team advising a fictional organization that depended on an older, unsupported system it could not afford to replace immediately. We analyzed the risk's likelihood and impact, weighed the business constraints, and recommended mitigating the risk by isolating the system, restricting access to authorized users, monitoring it, and planning a budget and timeline for replacement.
+- **Tools / Platforms:** Claude
+- **What I Learned:** I learned the four risk treatment options (mitigate, accept, avoid, and transfer) and that the most secure option isn't always the right business decision. Replacing the system would have reduced risk but caused major cost and disruption, so mitigation with a replacement plan was the more defensible choice. I also learned that some risk always remains, and management needs to understand and own it.
   
 #### [Vulnerability Prioritization](/assets/docs/Vulnerability%20Prioritization.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Led a team in an AI-driven simulation where a fictional hospital had six vulnerabilities but resources to fix only three that week. Our final Top 3 were an internet-facing patient portal vulnerability (CVSS 9.8, no web application firewall), a VPN flaw actively exploited by ransomware groups (CVSS 7.5), and a SQL injection in an API connected to databases containing payment card numbers and Social Security numbers. We deferred a 9.1-rated imaging server vulnerability because its fix required an eight-hour shutdown that would have disrupted emergency trauma care, and planned compensating controls until the next maintenance window.
+- **Tools / Platforms:** Claude, CVSS
+- **What I Learned:** I learned that vulnerability management means more than sorting by CVSS score. Active exploitation, internet exposure, sensitive data, and business impact can make a lower-scored vulnerability more urgent than a higher one. As team lead, I learned to keep the group focused, make sure everyone was heard, and adjust our ranking when new evidence appeared.
   
 #### [Cybersecurity Crisis Decision Room](/assets/docs/Cybersecurity%20Crisis%20Decision%20Room.pdf){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Served as Crisis Team Lead in a 10-round AI-driven simulation of a ransomware incident with possible data exfiltration, picking up after the SOC had escalated it. Our cross-functional team prioritized containment, scoping, and recovery; decided which critical service to restore first when resources were limited; refused to reconnect a partially affected system despite business pressure; and prepared an executive briefing for management.
+- **Tools / Platforms:** Claude
+- **What I Learned:** I learned how to make decisions with incomplete information by separating confirmed facts from assumptions, and why recovery must use verified clean backups even if that means more data loss or downtime. When new evidence showed compromised accounts, our team revised an earlier decision, which taught me that changing course based on evidence is a strength. I also learned how to communicate honestly with executives and customers without promising restoration times or making unsupported claims about data exposure.
   
 #### [Help Desk Role Simulation](/assets/docs/Help%20Desk%20Role%20Simulation.html){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Worked as an IT Help Desk analyst on a team in a simulated ServiceNow ticketing environment, handling 20 end-user tickets. Personally resolved or escalated tickets including a computer failing to boot (diagnosed as a RAM/POST failure from the beep pattern), a CEO gift card phishing email, a malicious USB drive, suspected ransomware, suspected unauthorized remote access, a locked payroll account, a request for admin credentials, and a request for a former employee's password.
+- **Tools / Platforms:** ServiceNow (simulator)
+- **What I Learned:** I learned how to document tickets clearly with work notes and resolution notes, assign priority based on impact and urgency, and recognize when a "help desk" issue is really a security incident that needs to be escalated to the SOC. I also learned to hold security boundaries under pressure, such as refusing to share passwords or admin credentials even when a user had an urgent deadline, and to verify a user's identity before resetting an account.
   
 #### [SOC Tier 1 Role Simulation](/assets/docs/SOC%20Tier%201%20Simulation.html){:target="_blank"}
-- **Description:**
-- **Tools / Platforms:**
+- **Description:** Worked on a team as SOC Tier 1 analysts triaging 20 simulated security alerts from SIEM, EDR, firewall, DLP, and cloud logs. Alerts included impossible travel logins, encoded PowerShell commands, data exfiltration, Mimikatz credential dumping, command-and-control beaconing, privilege escalation to Domain Admins, SQL injection attempts, ransomware precursors, malicious inbox forwarding rules, and a publicly exposed AWS S3 bucket.
+- **Tools / Platforms:** ServiceNow (simulator), SIEM, EDR, and cloud alert data
+- **What I Learned:** I learned the Tier 1 triage process: reviewing an alert, identifying what to investigate (source IPs, user accounts, process trees, authentication history), recommending containment, and deciding when to escalate to Tier 2 or Incident Response. I also learned to recognize common attacker techniques and to document findings without claiming more than the evidence supports.
 - **What I Learned:**
   
 #### Building This Portfolio
