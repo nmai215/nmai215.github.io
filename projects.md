@@ -63,6 +63,11 @@ permalink: /projects/
 - **Tools / Platforms:** Group Policy Management Console (GPMC), Group Policy Management Editor, Windows Server (Domain Controller)
 - **What I Learned:** I learned how organizations enforce security policies across every account at once through Group Policy, instead of configuring each user or computer by hand. I also learned what each setting protects against: complexity, length, and password history make passwords harder to guess or reuse, lockout rules stop brute-force attacks by blocking repeated login attempts, and disabling reversible encryption keeps passwords from being stored in a form that is easy to recover.
 
+#### [Strengthening System Security](/assets/docs/XP%6.pdf){:target="_blank"}
+- **Description:** Secured remote access to a production web server and a backup server. From a Linux machine and a Windows machine, I generated RSA key pairs and installed the public keys on the production server so administrators could log in with SSH keys instead of passwords. On the backup server, I installed and configured OTPW (One-Time Passwords) by generating a one-time password list, integrating OTPW into SSH's login process through PAM, updating the SSH server configuration, and testing that each password worked only once.
+- **Tools / Platforms:** SSH, `ssh-keygen`, `ssh-copy-id`, OTPW, PAM, Linux (Bash), Windows PowerShell, `nano`
+- **What I Learned:** I learned how public key authentication works: the private key stays on the user's machine while the public key is placed on the server, so no password is ever sent over the network and brute-force attacks become ineffective. I also learned how OTPW combines a memorized prefix password with a single-use password from a printed list, so a stolen or intercepted password can't be reused. Configuring SSH from both Linux and Windows showed me how to manage secure access across different operating systems. Finally, I learned that some lab settings, like keys without a passphrase and allowing direct root login, would be tightened in a real environment, where I would protect keys with a passphrase and require administrators to log in with their own accounts instead of root.
+
 ### NCL Cyberskyline
 #### NCL Fall 2026
 - **Description:**
