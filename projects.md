@@ -70,9 +70,9 @@ permalink: /projects/
 
 ### NCL Cyberskyline
 #### NCL Fall 2026
-- **Description:**
-- **Tools / Platforms:**
-- **What I Learned:**
+- **Description:** Competed in the National Cyber League, a national cybersecurity competition hosted on the Cyber Skyline platform, where students solve real-world challenges across nine security categories.
+- **Tools / Platforms:** Cyber Skyline
+- **What I Learned:** I learned how to apply my skills under time pressure across a wide range of security areas, from analyzing network traffic and log files to cracking encrypted messages, recovering digital evidence, and gathering information from public sources. My high score in Network Traffic Analysis reflected the packet analysis skills I built in my Wireshark labs, while the competition also showed me which areas to keep developing, especially password cracking, scanning and reconnaissance, and web application exploitation. Working through unfamiliar challenges strengthened my research and problem-solving skills, since many questions required learning a new tool or technique on the spot.
 
 ### Cybersecurity Workforce Simulations
 #### [GRC Risk Decision](/assets/docs/GRC%20Risk%20Decision.pdf){:target="_blank"}
