@@ -58,6 +58,11 @@ permalink: /projects/
 - **Tools / Platforms:** PowerShell, Windows Server (Domain Controller)
 - **What I Learned:** I learned how EternalBlue exploits a flaw in the outdated SMBv1 protocol, and why disabling vulnerable legacy protocols is an effective way to reduce a system's attack surface. I also learned to weigh security against availability: blocking port 445 entirely would have stopped the attack but also broken file sharing, while disabling only SMBv1 removed the risk and kept the network working. Finally, the lab reinforced the habit of verifying every change instead of assuming it worked.
 
+#### [Secure Domain Accounts & Passwords? Probably Worth](/assets/docs/XP%205.pdf){:target="_blank"}
+- **Description:** Created a Group Policy Object (GPO), then linked and enforced it at the domain level so its settings applied to every account in the domain. Following the organization's security policy, I configured password requirements (minimum and maximum password age, minimum length, password history, and complexity), disabled storing passwords with reversible encryption, and set account lockout rules (lockout threshold, lockout duration, and the reset counter).
+- **Tools / Platforms:** Group Policy Management Console (GPMC), Group Policy Management Editor, Windows Server (Domain Controller)
+- **What I Learned:** I learned how organizations enforce security policies across every account at once through Group Policy, instead of configuring each user or computer by hand. I also learned what each setting protects against: complexity, length, and password history make passwords harder to guess or reuse, lockout rules stop brute-force attacks by blocking repeated login attempts, and disabling reversible encryption keeps passwords from being stored in a form that is easy to recover.
+
 ### NCL Cyberskyline
 #### NCL Fall 2026
 - **Description:**
