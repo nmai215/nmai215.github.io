@@ -29,7 +29,6 @@ permalink: /skills/
 - **Identity & Access Management:** Applied least privilege across Active Directory and Linux, enforced domain password policies, and secured remote access with SSH keys and one-time passwords.
 - **Governance, Risk & Compliance (GRC):** Analyzed risk from a legacy system and recommended mitigation using risk treatment options.
 - **Incident Response & Business Continuity:** Led a crisis team through a simulated ransomware incident, prioritizing containment, recovery, and stakeholder communication.
-- **Digital Forensics, Cryptography & OSINT:** Scored 82% in Forensics, 87% in Cryptography, and 90% in Open Source Intelligence in the National Cyber League.
 - **Industrial Control Systems (ICS) Security:** Completed CISA's 11-course ICS cybersecurity training series.
 
 ### Professional Skills
