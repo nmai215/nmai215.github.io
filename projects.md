@@ -99,12 +99,12 @@ permalink: /projects/
 - **Tools / Platforms:** Claude
 - **What I Learned:** I learned how to make decisions with incomplete information by separating confirmed facts from assumptions, and why recovery must use verified clean backups even if that means more data loss or downtime. When new evidence showed compromised accounts, our team revised an earlier decision, which taught me that changing course based on evidence is a strength. I also learned how to communicate honestly with executives and customers without promising restoration times or making unsupported claims about data exposure.
   
-#### [Help Desk Role Simulation]
+#### Help Desk Role Simulation
 - **Description:** Worked as an IT Help Desk analyst on a team in a simulated ServiceNow ticketing environment, handling 20 end-user tickets. Personally resolved or escalated tickets including a computer failing to boot (diagnosed as a RAM/POST failure from the beep pattern), a CEO gift card phishing email, a malicious USB drive, suspected ransomware, suspected unauthorized remote access, a locked payroll account, a request for admin credentials, and a request for a former employee's password.
 - **Tools / Platforms:** ServiceNow (simulator)
 - **What I Learned:** I learned how to document tickets clearly with work notes and resolution notes, assign priority based on impact and urgency, and recognize when a "help desk" issue is really a security incident that needs to be escalated to the SOC. I also learned to hold security boundaries under pressure, such as refusing to share passwords or admin credentials even when a user had an urgent deadline, and to verify a user's identity before resetting an account.
   
-#### [SOC Tier 1 Role Simulation]
+#### SOC Tier 1 Role Simulation
 - **Description:** Worked on a team as SOC Tier 1 analysts triaging 20 simulated security alerts from SIEM, EDR, firewall, DLP, and cloud logs. Alerts included impossible travel logins, encoded PowerShell commands, data exfiltration, Mimikatz credential dumping, command-and-control beaconing, privilege escalation to Domain Admins, SQL injection attempts, ransomware precursors, malicious inbox forwarding rules, and a publicly exposed AWS S3 bucket.
 - **Tools / Platforms:** ServiceNow (simulator), SIEM, EDR, and cloud alert data
 - **What I Learned:** I learned the Tier 1 triage process: reviewing an alert, identifying what to investigate (source IPs, user accounts, process trees, authentication history), recommending containment, and deciding when to escalate to Tier 2 or Incident Response. I also learned to recognize common attacker techniques and to document findings without claiming more than the evidence supports.
