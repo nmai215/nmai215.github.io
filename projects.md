@@ -16,6 +16,7 @@ permalink: /projects/
 - **Description:** Practiced threat hunting by generating system activity on a Windows 11 machine, such as making failed login attempts and running PowerShell activity, and then using Splunk to search and analyze the resulting Sysmon logs.
 - **Tools / Platforms:** Sysmon, Splunk, Windows 11
 - **What I Learned:** I learned how to proactively hunt for threats instead of waiting for alerts, and what types of activity can indicate an attack, such as suspicious process creation and password spraying. I also learned how to write Splunk searches to find these patterns in large volumes of log data.
+![Splunk search results showing Sysmon events](/assets/images/splunk%20ss.png)
   
 #### [Wireshark Essentials](/assets/docs/Wireshark%20essentials.pdf){:target="_blank"}
 - **Description:** Captured and analyzed live network traffic in Wireshark, applying display filters and inspecting individual packets to understand how data moves across a network.
