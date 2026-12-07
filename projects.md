@@ -38,6 +38,12 @@ permalink: /projects/
 - **Tools / Platforms:** Windows 11, Windows Security, Windows Defender Firewall
 - **What I Learned:** I learned how each control reduces the system's attack surface: PUA protection blocks unwanted software, tamper protection stops malware from disabling security settings, automatic screen lock prevents unauthorized physical access, and the firewall filters unwanted network traffic. I also learned that threats are always present even when no attack is visible, so layering multiple protections (defense in depth) is essential to keeping a system secure.
 
+#### [Authentication and Password Security](/assets/docs/Password%20security.pdf){:target="_blank"}
+- **Description:** Used Python to explore how passwords are stored and attacked. I ran a script (`hash_maker.py`) that converts passwords into SHA-256 hashes, then ran a dictionary attack script (`crack_demo.py`) that hashes common passwords and compares them to the stored hash to look for a match. When the hashing script failed with an indentation error, I found and fixed the problem in the Python code before continuing.
+- **Tools / Platforms:** Python, `hashlib` (SHA-256), Windows Command Prompt, Windows 11
+- **What I Learned:** I learned why systems store password hashes instead of plain-text passwords: hashing is one-way, so a stolen hash can't simply be reversed. I also learned how attackers get around this with dictionary and brute-force attacks, which hash huge numbers of guesses until one matches. Weak and common passwords fall quickly this way, while the long passphrase I tested wasn't found in the dictionary at all. This showed me why strong password policies and multi-factor authentication matter: even if an attacker guesses or cracks a password, MFA adds another barrier between them and the account.
+
+
 ### XP Cyber Challenges
 #### [Interns & HR on the Domain Controller](/assets/docs/XP%201.pdf){:target="_blank"}
 - **Description:** Secured a company's file shares so that only authorized employees could access sensitive HR and Accounting data. In Active Directory, I disabled a user account, created security groups (HRSec, AccountingSec, and Miscellaneous), assigned users to them, and restricted two users so they could only log on to a specific workstation. On a Linux file server, I configured Samba shares and file system permissions so that each share was limited to its department's security group and Domain Admins, with access explicitly denied to everyone else.
