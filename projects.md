@@ -99,7 +99,6 @@ permalink: /projects/
 - **Description:** Worked on a team as SOC Tier 1 analysts triaging 20 simulated security alerts from SIEM, EDR, firewall, DLP, and cloud logs. Alerts included impossible travel logins, encoded PowerShell commands, data exfiltration, Mimikatz credential dumping, command-and-control beaconing, privilege escalation to Domain Admins, SQL injection attempts, ransomware precursors, malicious inbox forwarding rules, and a publicly exposed AWS S3 bucket.
 - **Tools / Platforms:** ServiceNow (simulator), SIEM, EDR, and cloud alert data
 - **What I Learned:** I learned the Tier 1 triage process: reviewing an alert, identifying what to investigate (source IPs, user accounts, process trees, authentication history), recommending containment, and deciding when to escalate to Tier 2 or Incident Response. I also learned to recognize common attacker techniques and to document findings without claiming more than the evidence supports.
-- **What I Learned:**
   
 #### Building This Portfolio
 - **Description:** Designed and built this portfolio website from scratch using GitHub Pages, organizing my work into separate pages with a shared navigation bar.
