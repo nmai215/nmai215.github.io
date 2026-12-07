@@ -27,12 +27,14 @@ permalink: /projects/
 - **Description:** Analyzed network traffic captures from simulated attacks to identify suspicious behavior and determine what type of attack occurred.
 - **Tools / Platforms:** Wireshark, Windows 11
 - **What I Learned:** I learned how to recognize attack patterns in network traffic and identify two types of attacks: a port scan, revealed by a single host sending connection requests to many ports in a short time, and a brute-force attack, revealed by repeated login attempts against HTTP from the same source. This showed me how analysts use packet captures to confirm and classify attacks during an investigation.
+![Filtered results in Wireshark](/assets/images/wireshark.png)
   
 #### [Vulnerability Scanning: Nessus](/assets/docs/Vulnerability%20scanning.pdf){:target="_blank"}
 - **Description:** Ran a vulnerability scan on my own Windows 11 system using Nessus, then reviewed and prioritized the findings by severity.
 - **Tools / Platforms:** Nessus, Windows 11
 - **What I Learned:** I learned how to read a Nessus report, where findings are ranked by severity (Critical, High, Medium, Low, and Info), and how to interpret issues, such as an untrusted SSL certificate. I also learned why vulnerability scanning is a proactive security control: even when few vulnerabilities are found, it identifies weaknesses before an attacker can exploit them. Scan results also help security teams make risk-based decisions by separating real risks from background noise.
-  
+![Nessus Scan Results](/assets/images/nessus%20scan.png)
+
 #### [Windows System Hardening](/assets/docs/System%20hardening.pdf){:target="_blank"}
 - **Description:** Hardened a Windows 11 system by enabling security controls that reduce risk, including potentially unwanted app (PUA) protection, tamper protection, automatic screen lock, and Windows Defender Firewall.
 - **Tools / Platforms:** Windows 11, Windows Security, Windows Defender Firewall
@@ -42,7 +44,7 @@ permalink: /projects/
 - **Description:** Used Python to explore how passwords are stored and attacked. I ran a script (`hash_maker.py`) that converts passwords into SHA-256 hashes, then ran a dictionary attack script (`crack_demo.py`) that hashes common passwords and compares them to the stored hash to look for a match. When the hashing script failed with an indentation error, I found and fixed the problem in the Python code before continuing.
 - **Tools / Platforms:** Python, `hashlib` (SHA-256), Windows Command Prompt, Windows 11
 - **What I Learned:** I learned why systems store password hashes instead of plain-text passwords: hashing is one-way, so a stolen hash can't simply be reversed. I also learned how attackers get around this with dictionary and brute-force attacks, which hash huge numbers of guesses until one matches. Weak and common passwords fall quickly this way, while the long passphrase I tested wasn't found in the dictionary at all. This showed me why strong password policies and multi-factor authentication matter: even if an attacker guesses or cracks a password, MFA adds another barrier between them and the account.
-
+![Password hashing in Command Prompt](/assets/images/password%20hashing.png)
 
 ### XP Cyber Challenges
 #### [Interns & HR on the Domain Controller](/assets/docs/XP%201.pdf){:target="_blank"}
