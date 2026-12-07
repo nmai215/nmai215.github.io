@@ -14,7 +14,7 @@ Hello! I'm Mai Nguyen, a sophomore at Houston City College, studying Computer Sy
 - HCC Computer Science Association 
 
 ## Competitions and Challenges
-- **NCL (National Cyber League)** – 2026
+- **NCL (National Cyber League)** – Fall 2026
 - **XP Cyber Range Challenges** 
 
 ## Work Experience
@@ -35,11 +35,11 @@ My short-term goal is to begin my career in IT or, ideally, as a Tier 1 SOC anal
 
 My grandmother has always been my role model. When she became a victim of hacking, I saw firsthand how much harm a cyberattack can cause to real people. When I was deciding whether to leave my plan of becoming a surgeon, her words reminded me that following my passion wasn't giving up: it was choosing a life I'd be happy with. She's the reason I had the courage to pursue cybersecurity, and her experience with being hacked reminds me every day why this work matters.
 
-## Word Cloud
-![Word cloud](assets/images/wordcloud.jpg)
-
 ## My contact
 Email: [starnguyen0215@gmail.com](mailto:starnguyen0215@gmail.com)\
 LinkedIn: [https://www.linkedin.com/in/mai-nguyen-479b6137b](https://www.linkedin.com/in/mai-nguyen-479b6137b)
+
+## Word Cloud
+![Word cloud](assets/images/wordcloud.jpg)
 
 
